@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Team AI Week</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #f8f7f4; color: #1a1a1a; }
+  .page { max-width: 760px; margin: 0 auto; padding: 2.5rem 1.5rem; }
+  .hero { text-align: center; margin-bottom: 2.5rem; }
+  .hero h1 { font-size: 28px; font-weight: 500; }
+  .hero p { font-size: 15px; color: #555; margin-top: 0.5rem; line-height: 1.6; max-width: 560px; margin-left: auto; margin-right: auto; }
+  .section-label { font-size: 11px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.08em; color: #888; margin-bottom: 1rem; }
+  .badge { display: inline-block; font-size: 11px; font-weight: 500; padding: 3px 10px; border-radius: 6px; white-space: nowrap; }
+  .badge-blue { background: #E6F1FB; color: #0C447C; }
+  .badge-teal { background: #E1F5EE; color: #085041; }
+  .badge-purple { background: #EEEDFE; color: #3C3489; }
+  .badge-amber { background: #FAEEDA; color: #633806; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 2rem; }
+  .stat { background: #efefed; border-radius: 8px; padding: 1rem; }
+  .stat-num { font-size: 22px; font-weight: 500; }
+  .stat-label { font-size: 12px; color: #666; margin-top: 2px; line-height: 1.4; }
+  .day-card { background: #fff; border: 0.5px solid #ddd; border-radius: 12px; padding: 1.25rem 1.5rem; margin-bottom: 1rem; }
+  .day-header { display: flex; align-items: baseline; gap: 12px; margin-bottom: 0.35rem; }
+  .day-title { font-size: 17px; font-weight: 500; }
+  .day-subtitle { font-size: 13px; color: #666; margin-bottom: 1rem; }
+  .blocks { display: flex; flex-direction: column; gap: 6px; }
+  .block { display: flex; gap: 12px; align-items: flex-start; }
+  .time { font-size: 12px; color: #999; min-width: 82px; padding-top: 2px; }
+  .block-title { font-size: 14px; font-weight: 500; }
+  .block-desc { font-size: 13px; color: #555; margin-top: 2px; line-height: 1.5; }
+  .divider { border: none; border-top: 0.5px solid #e5e5e5; margin: 0.85rem 0; }
+  .output-row { display: flex; gap: 8px; margin-top: 1rem; padding-top: 1rem; border-top: 0.5px solid #e5e5e5; }
+  .output-label { font-size: 11px; font-weight: 500; color: #999; text-transform: uppercase; letter-spacing: 0.07em; min-width: 60px; padding-top: 2px; }
+  .output-text { font-size: 13px; color: #555; line-height: 1.5; }
+  .tool-pill { display: inline-block; font-size: 11px; background: #f2f1ee; border: 0.5px solid #ddd; border-radius: 20px; padding: 2px 9px; color: #555; margin: 3px 2px 0 0; }
+  .faq-section { margin-top: 2rem; }
+  .faq-card { background: #efefed; border-radius: 12px; padding: 1.25rem 1.5rem; margin-bottom: 0.75rem; }
+  .faq-q { font-size: 14px; font-weight: 500; margin-bottom: 4px; }
+  .faq-a { font-size: 13px; color: #555; line-height: 1.6; }
+  .footer { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 0.5px solid #e5e5e5; text-align: center; font-size: 13px; color: #aaa; }
+  @media (max-width: 500px) {
+    .stats { grid-template-columns: 1fr 1fr; }
+    .time { min-width: 62px; font-size: 11px; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="hero">
+    <span class="badge badge-blue" style="margin-bottom: 0.75rem;">Team AI Week</span>
+    <h1>Four days to go from curious to shipping</h1>
+    <p>This week is about doing, not just learning. You'll leave with real agents running in real workflows — built by you, for you.</p>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="stat-num">4</div><div class="stat-label">days of focused build time</div></div>
+    <div class="stat"><div class="stat-num">8–10</div><div class="stat-label">people building together</div></div>
+    <div class="stat"><div class="stat-num">1</div><div class="stat-label">shipped agent per person</div></div>
+    <div class="stat"><div class="stat-num">Daily</div><div class="stat-label">show & tell + office hours</div></div>
+  </div>
+
+  <div class="section-label">The week at a glance</div>
+
+  <!-- DAY 1 -->
+  <div class="day-card">
+    <div class="day-header">
+      <span class="badge badge-blue">Day 1 — Monday</span>
+      <span class="day-title">Orient & Inspire</span>
+    </div>
+    <div class="day-subtitle">Get hands on Claude, find your use case, and brainstorm as a team.</div>
+    <div class="blocks">
+      <div class="block">
+        <div class="time">9:00–12:00</div>
+        <div>
+          <div class="block-title">Company-wide structured programming</div>
+          <div class="block-desc">Shared sessions run by the broader org — foundations, tooling setup, and context on the company's AI direction.</div>
+        </div>
+      </div>
+      <hr class="divider">
+      <div class="block">
+        <div class="time">12:30–1:00</div>
+        <div>
+          <div class="block-title">Team kickoff + getting started with Claude</div>
+          <div class="block-desc">Peter kicks off the team week and does a short live demo on how to get started with Claude — how to prompt well, what good looks like, and a few tricks that change everything right away.</div>
+          <div style="margin-top:6px;"><span class="tool-pill">Claude.ai</span><span class="tool-pill">Cowork</span><span class="tool-pill">Skills folders</span></div>
+        </div>
+      </div>
+      <div class="block">
+        <div class="time">1:00–2:30</div>
+        <div>
+          <div class="block-title">Use case brainstorm</div>
+          <div class="block-desc">Each person maps 2–3 repetitive or annoying workflows. The group discusses what's realistic to build in a week, then votes on the most valuable ideas. This becomes your personal build backlog.</div>
+        </div>
+      </div>
+      <div class="block">
+        <div class="time">2:30–3:30</div>
+        <div>
+          <div class="block-title">Explore time — try the tools yourself</div>
+          <div class="block-desc">Open exploration. Start poking at your use case with Claude.ai. Try Cowork for desktop task automation. Browse skills folders to see what's already been built. No pressure to produce anything — just get comfortable.</div>
+          <div style="margin-top:6px;"><span class="tool-pill">Claude.ai</span><span class="tool-pill">Cowork</span><span class="tool-pill">Skills folders</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="output-row">
+      <div class="output-label">Output</div>
+      <div class="output-text">A prioritized backlog of agent ideas. Every person has a clear use case and has had their first hands-on session with the tools.</div>
+    </div>
+  </div>
+
+  <!-- DAY 2 -->
+  <div class="day-card">
+    <div class="day-header">
+      <span class="badge badge-teal">Day 2 — Tuesday</span>
+      <span class="day-title">First Build</span>
+    </div>
+    <div class="day-subtitle">Learn how an expert thinks, then build your own first working agent.</div>
+    <div class="blocks">
+      <div class="block">
+        <div class="time">9:00–10:00</div>
+        <div>
+          <div class="block-title">How an expert builds an agent — live walkthrough</div>
+          <div class="block-desc">A team member (or guest) screen-shares their real process from scratch — how they break down a problem, write prompts, use skills folders, and debug when things go sideways. No slides.</div>
+          <div style="margin-top:6px;"><span class="tool-pill">Claude.ai</span><span class="tool-pill">Cowork</span><span class="tool-pill">Skills folders</span></div>
+        </div>
+      </div>
+      <div class="block">
+        <div class="time">10:00–10:20</div>
+        <div>
+          <div class="block-title">Peter's live kickoff build</div>
+          <div class="block-desc">Peter screen-shares and builds something fast — narrating every decision in real time. Suggestion: an agent that summarizes a weekly Slack thread and drafts a status update using Cowork.</div>
+          <div style="margin-top:6px;"><span class="tool-pill">Claude.ai</span><span class="tool-pill">Cowork</span></div>
+        </div>
+      </div>
+      <div class="block">
+        <div class="time">10:30–12:00</div>
+        <div>
+          <div class="block-title">Build time + office hours open</div>
+          <div class="block-desc">Heads-down time. One designated person holds a standing Zoom room for anyone who gets stuck. Use Claude.ai for prompt-based agents, Cowork for desktop automation, and skills folders as starting points.</div>
+        </div>
+      </div>
+      <div class="block">
+        <div class="time">1:00–2:00</div>
+        <div>
+          <div class="block-title">Build time continues</div>
+          <div class="block-desc">Office hours remain open all afternoon.</div>
+        </div>
+      </div>
+      <div class="block">
+        <div class="time">2:00–3:00</div>
+        <div>
+          <div class="block-title">Show & tell — 6 min per person</div>
+          <div class="block-desc">Everyone shares what they built, what's working, and where they're stuck. No polish required. Showing failures and dead ends is encouraged — it helps the whole team.</div>
+        </div>
+      </div>
+    </div>
+    <div class="output-row">
+      <div class="output-label">Output</div>
+      <div class="output-text">Every person has a working v1 — even if rough. Blockers are named and the team problem-solves together in the open.</div>
+    </div>
+  </div>
+
+  <!-- DAY 3 -->
+  <div class="day-card">
+    <div class="day-header">
+      <span class="badge badge-purple">Day 3 — Wednesday</span>
+      <span class="day-title">Go Deeper</span>
+    </div>
+    <div class="day-subtitle">Connect agents to real tools and real data. Make them actually useful.</div>
+    <div class="blocks">
+      <div class="block">
+        <div class="time">9:00–9:30</div>
+        <div>
+          <div class="block-title">Live kickoff build — integrations focus</div>
+          <div class="block-desc">Peter (or a team volunteer) screen-shares and builds something connected to a real data source. Suggestion: an agent that reads a data export and drafts a summary report using Claude and Cowork.</div>
+          <div style="margin-top:6px;"><span class="tool-pill">Claude.ai</span><span class="tool-pill">Cowork</span><span class="tool-pill">Skills folders</span></div>
+        </div>
+      </div>
+      <div class="block">
+        <div class="time">9:30–12:00</div>
+        <div>
+          <div class="block-title">Build time + office hours</div>
+          <div class="block-desc">Focus: harden your Day 2 prototype. Connect it to one real input or output — a doc, a Slack message, a spreadsheet, a calendar. Office hours open all day.</div>
+        </div>
+      </div>
+      <div class="block">
+        <div class="time">1:00–2:00</div>
+        <div>
+          <div class="block-title">Build time continues</div>
+        </div>
+      </div>
+      <div class="block">
+        <div class="time">2:00–3:00</div>
+        <div>
+          <div class="block-title">Show & tell — 6 min per person</div>
+          <div class="block-desc">Same format as Day 2. Emphasis today: what changed from yesterday, what you'd do differently, and what you want to finish by tomorrow.</div>
+        </div>
+      </div>
+    </div>
+    <div class="output-row">
+      <div class="output-label">Output</div>
+      <div class="output-text">Agents connected to at least one real data source or tool. Everyone has a clear finishing goal going into Day 4.</div>
+    </div>
+  </div>
+
+  <!-- DAY 4 -->
+  <div class="day-card">
+    <div class="day-header">
+      <span class="badge badge-amber">Day 4 — Thursday</span>
+      <span class="day-title">Ship & Celebrate</span>
+    </div>
+    <div class="day-subtitle">Finish your agent, present it to the team, and vote on the best one.</div>
+    <div class="blocks">
+      <div class="block">
+        <div class="time">9:00–11:30</div>
+        <div>
+          <div class="block-title">Final build & polish time</div>
+          <div class="block-desc">No kickoff demo today — just heads-down finishing time. Office hours available. Aim to have a clean demo flow ready by noon.</div>
+        </div>
+      </div>
+      <div class="block">
+        <div class="time">12:30–2:30</div>
+        <div>
+          <div class="block-title">Final presentations — 10 min per person</div>
+          <div class="block-desc">Each person presents: what the agent does, what problem it solves, a live demo, and what you'd build next. External stakeholders welcome.</div>
+          <div style="margin-top:6px;"><span class="tool-pill">Claude.ai</span><span class="tool-pill">Cowork</span></div>
+        </div>
+      </div>
+      <div class="block">
+        <div class="time">2:30–3:00</div>
+        <div>
+          <div class="block-title">Team vote + award</div>
+          <div class="block-desc">Everyone votes on the most impressive build. Winner gets a gift card. All agents reviewed for production candidates with an owner assigned to each.</div>
+        </div>
+      </div>
+    </div>
+    <div class="output-row">
+      <div class="output-label">Output</div>
+      <div class="output-text">Every person has shipped an agent. A shortlist of 2–3 moves to production with an assigned owner.</div>
+    </div>
+  </div>
+
+  <!-- FAQ -->
+  <div class="faq-section">
+    <div class="section-label" style="margin-top:2rem;">Common questions</div>
+
+    <div class="faq-card">
+      <div class="faq-q">Do I need to know how to code?</div>
+      <div class="faq-a">No. The primary tools this week — Claude.ai and Cowork — are designed to be used in plain language. If you can write a clear sentence explaining what you want, you can build an agent. Skills folders give you pre-built starting points so you're never starting from a blank page. Technical teammates will be on office hours if you hit anything more complex.</div>
+    </div>
+
+    <div class="faq-card">
+      <div class="faq-q">What tools will we be using?</div>
+      <div class="faq-a">Three main ones. Claude.ai is the primary AI interface — use it for drafting, summarizing, reasoning, and prompt-based agents. Cowork is a desktop tool that lets you automate file and task management without writing code. Skills folders are shared collections of pre-built agent templates and prompts — always check there before starting something from scratch.</div>
+    </div>
+
+    <div class="faq-card">
+      <div class="faq-q">What if I don't have a use case idea yet?</div>
+      <div class="faq-a">That's exactly what the Day 1 brainstorm is for. We'll map ideas as a team and you'll leave with at least one clear starting point. If you want to come prepared, think about: what's the most repetitive thing you do each week that involves reading, writing, summarizing, or moving information between places?</div>
+    </div>
+
+    <div class="faq-card">
+      <div class="faq-q">What does "shipped" mean at the end of the week?</div>
+      <div class="faq-a">It means you have something that runs and does something useful — even if it's rough. It doesn't mean production-ready or polished. The goal is a working proof of concept you can demo live and describe the value of. The best ones will move to production after the week ends.</div>
+    </div>
+
+    <div class="faq-card">
+      <div class="faq-q">Will I have enough time to actually build something?</div>
+      <div class="faq-a">Yes — there's roughly 4–5 hours of protected build time per day on Days 2 and 3. Please block your calendar and treat it like a sprint. If you get stuck, office hours are open every build day — don't spin for more than 20 minutes alone before asking for help.</div>
+    </div>
+
+    <div class="faq-card">
+      <div class="faq-q">How does the Day 4 voting work?</div>
+      <div class="faq-a">After all presentations, the team votes on the most impressive build. One winner gets a gift card. Every agent also gets reviewed for production potential — the goal isn't just to celebrate, but to identify what's actually worth continuing after the week ends.</div>
+    </div>
+  </div>
+
+  <div class="footer">Questions before the week? Reach out to Peter.</div>
+</div>
+</body>
+</html>
